@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stationery Coalition Co | Modern Stationery</title>
+  <meta name="description" content="Stationery Coalition Co – modern, minimal, premium stationery products." />
+  <meta name="keywords" content="modern stationery, pencils, notebooks, design stationery" />
+  <link rel="canonical" href="https://yourdomain.com/" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #6366f1;   /* Indigo */
+      --accent-2: #22c55e; /* Green */
+      --accent-3: #f97316; /* Orange */
+      --accent-4: #06b6d4; /* Cyan */
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
+      line-height: 1.6;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header img { height: 48px; }
+
+    nav a {
+      margin-left: 24px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+      font-size: 15px;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      transition: width 0.25s ease;
+    }
+
+    nav a:hover::after { width: 100%; }
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 24px;
+      background: radial-gradient(circle at top, #eef2ff, #ffffff 60%);
+    }
+
+    .hero h1 {
+      font-size: clamp(44px, 6vw, 74px);
+      letter-spacing: -1.5px;
+      margin-bottom: 16px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-4));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 640px;
+      font-size: 18px;
+      color: var(--muted);
+      margin-bottom: 36px;
+    }
+
+    .btn {
+      padding: 14px 34px;
+      border-radius: 40px;
+      border: none;
+      text-decoration: none;
+      color: #ffffff;
+      background: linear-gradient(90deg, var(--accent), var(--accent-4));
+      font-weight: 600;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      box-shadow: 0 10px 30px rgba(99,102,241,0.35);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 40px rgba(99,102,241,0.45);
+    }
+
+    .section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 120px 32px;
+    }
+
+    .section h2 {
+      font-size: 38px;
+      margin-bottom: 24px;
+      letter-spacing: -0.5px;
+    }
+
+    .section p {
+      max-width: 720px;
+      color: var(--muted);
+    }
+
+    .grid {
+      margin-top: 56px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+    }
+
+    .card {
+      padding: 44px 36px;
+      border-radius: 24px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, var(--accent), var(--accent-2), var(--accent-3));
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .card:hover::before { opacity: 0.08; }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 50px rgba(15,23,42,0.12);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-size: 22px;
+      position: relative;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 48px 24px;
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+      background: linear-gradient(180deg, #ffffff, #f1f5f9);
+    }
+
+    @media (max-width: 600px) {
+      nav a { margin-left: 14px; }
+      .section { padding: 80px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="Stationery Coalition Co Logo" />
+    <nav>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Designed to Write Better</h1>
+    <p>Minimal, modern stationery crafted for clarity, creativity, and everyday performance.</p>
+    <a class="btn" href="#products">View Collection</a>
+  </section>
+
+  <section id="about" class="section">
+    <h2>Our Philosophy</h2>
+    <p><strong>We design for intention.</strong> In a world saturated with excess, we believe stationery should be deliberate, restrained, and purposeful. Every object we create begins with a single question: does this improve the act of thinking and writing?</p>
+    <p>We value clarity over decoration, function over noise, and longevity over trends. Our products are not designed to demand attention, but to earn trust through consistency, balance, and quiet confidence.</p>
+    <p>Materials are chosen for how they feel in the hand. Forms are refined until nothing unnecessary remains. What is left is stationery that supports focus, creativity, and daily discipline — tools that disappear so ideas can surface.</p>
+    <p>Stationery Coalition Co exists for those who believe that writing is not obsolete, that craft still matters, and that the simplest tools, when made well, have the greatest impact.</p>
+  </section>
+
+  <section id="products" class="section">
+    <h2>Products</h2>
+    <div class="grid">
+      <a href="https://theyologroupltd.github.io/Yolopencils.github.io/" target="_blank" style="text-decoration:none;color:inherit;">
+        <div class="card">
+          <h3>Pencils & Pens</h3>
+          <p>Precision pencils and smooth-flow pens from the house of <strong>YOLO Pencils</strong>, crafted for balance, durability, and everyday writing confidence.</p>
+        </div>
+      </a>
+      <div class="card">
+        <h3>Mini Booklets</h3>
+        <p>Thoughtfully designed mini booklets from the house of <strong>YOLO Scribe</strong>, perfect for notes, ideas, and creative expression on the go.</p>
+      </div>
+      <div class="card">
+        <h3>Bookmarks</h3>
+        <p>Elegant, functional bookmarks from the house of <strong>Pagely Studios</strong>, designed to complement reading with style and precision.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: info@stationerycoalition.co</p>
+  </section>
+
+  <footer>
+    © 2026 Stationery Coalition Co. Built with clarity and purpose.
+  </footer>
+
+</body>
+</html>
